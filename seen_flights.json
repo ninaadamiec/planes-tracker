@@ -29,26 +29,6 @@
       "callsign": "CMB557",
       "first_added": "2026-12-02T01:01:17.002026+00:00",
       "fa_unconfirmed_dest": ""
-    },
-    "a4f6a5": {
-      "callsign": "CMB378",
-      "first_added": "2026-12-02T01:20:39.167088+00:00",
-      "fa_unconfirmed_dest": "EPRZ"
-    },
-    "a8699a": {
-      "callsign": "CMB588",
-      "first_added": "2026-12-02T01:40:48.537253+00:00",
-      "fa_unconfirmed_dest": ""
-    },
-    "a8c3bd": {
-      "callsign": "CMB510",
-      "first_added": "2026-12-02T01:40:49.790908+00:00",
-      "fa_unconfirmed_dest": ""
-    },
-    "a8bf91": {
-      "callsign": "CMB539",
-      "first_added": "2026-12-02T01:40:52.647296+00:00",
-      "fa_unconfirmed_dest": ""
     }
   }
 }
