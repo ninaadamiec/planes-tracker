@@ -25,21 +25,5 @@
     "CMB584_EPPO_2026-12-02": "2026-12-02T17:40:39.789307+00:00",
     "ADB5584__2026-12-02": "2026-12-02T21:01:16.071244+00:00"
   },
-  "pending": {
-    "a5e9af": {
-      "callsign": "CMB548",
-      "first_added": "2026-12-02T22:01:12.652092+00:00",
-      "fa_unconfirmed_dest": ""
-    },
-    "5082a8": {
-      "callsign": "CVK7071",
-      "first_added": "2026-12-02T22:01:13.810218+00:00",
-      "fa_unconfirmed_dest": ""
-    },
-    "ab9639": {
-      "callsign": "CMB582",
-      "first_added": "2026-12-02T22:01:16.442587+00:00",
-      "fa_unconfirmed_dest": ""
-    }
-  }
+  "pending": {}
 }
