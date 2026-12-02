@@ -27,8 +27,13 @@
   "pending": {
     "a4f6a5": {
       "callsign": "CMB378",
-      "first_added": "2026-12-02T00:40:40.780903+00:00",
+      "first_added": "2026-12-02T01:01:11.421087+00:00",
       "fa_unconfirmed_dest": "EPRZ"
+    },
+    "ad3c48": {
+      "callsign": "CMB557",
+      "first_added": "2026-12-02T01:01:17.002026+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
