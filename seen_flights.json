@@ -26,10 +26,10 @@
     "ADB5588__2026-12-02": "2026-12-02T12:20:40.875656+00:00"
   },
   "pending": {
-    "152c98": {
-      "callsign": "VDA8281",
-      "first_added": "2026-12-02T12:40:49.956878+00:00",
-      "fa_unconfirmed_dest": ""
+    "ab2ae1": {
+      "callsign": "CMB584",
+      "first_added": "2026-12-02T13:40:44.424373+00:00",
+      "fa_unconfirmed_dest": "EPPO"
     }
   }
 }
