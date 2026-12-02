@@ -27,6 +27,21 @@
       "callsign": "CMB378",
       "first_added": "2026-12-01T23:40:43.718299+00:00",
       "fa_unconfirmed_dest": "EPRZ"
+    },
+    "a95c2f": {
+      "callsign": "CMB141",
+      "first_added": "2026-12-02T00:01:18.434511+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "a8bf91": {
+      "callsign": "CMB539",
+      "first_added": "2026-12-02T00:01:19.701685+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "ab9639": {
+      "callsign": "CMB582",
+      "first_added": "2026-12-02T00:01:20.969368+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
