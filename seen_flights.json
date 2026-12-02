@@ -25,14 +25,19 @@
     "ADB588F__2026-12-02": "2026-12-02T00:20:47.358739+00:00"
   },
   "pending": {
-    "a4f6a5": {
-      "callsign": "CMB378",
-      "first_added": "2026-12-02T07:20:37.620557+00:00",
-      "fa_unconfirmed_dest": "EPRZ"
-    },
     "152c96": {
       "callsign": "VDA8094",
       "first_added": "2026-12-02T07:40:48.612919+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "a4e6a5": {
+      "callsign": "CMB378",
+      "first_added": "2026-12-02T08:01:15.276990+00:00",
+      "fa_unconfirmed_dest": "EPRZ"
+    },
+    "15409f": {
+      "callsign": "VDA8240",
+      "first_added": "2026-12-02T08:01:16.999521+00:00",
       "fa_unconfirmed_dest": ""
     }
   }
