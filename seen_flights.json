@@ -31,6 +31,16 @@
       "callsign": "CMB584",
       "first_added": "2026-12-03T01:01:17.615025+00:00",
       "fa_unconfirmed_dest": "EPPO"
+    },
+    "a5e9af": {
+      "callsign": "CMB548",
+      "first_added": "2026-12-03T01:20:47.538435+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "ab9639": {
+      "callsign": "CMB582",
+      "first_added": "2026-12-03T01:20:50.130843+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
