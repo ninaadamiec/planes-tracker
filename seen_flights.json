@@ -29,26 +29,5 @@
     "ADB5624__2026-12-03": "2026-12-03T10:01:14.736716+00:00",
     "ADB358F__2026-12-03": "2026-12-03T12:41:09.775985+00:00"
   },
-  "pending": {
-    "ab4ea9": {
-      "callsign": "CMB119",
-      "first_added": "2026-12-03T23:20:52.051915+00:00",
-      "fa_unconfirmed_dest": ""
-    },
-    "a8bc4f": {
-      "callsign": "CMB140",
-      "first_added": "2026-12-03T23:20:53.294512+00:00",
-      "fa_unconfirmed_dest": ""
-    },
-    "a865e3": {
-      "callsign": "CMB534",
-      "first_added": "2026-12-03T23:20:55.870876+00:00",
-      "fa_unconfirmed_dest": ""
-    },
-    "a5ed66": {
-      "callsign": "CMB500",
-      "first_added": "2026-12-03T23:20:57.118806+00:00",
-      "fa_unconfirmed_dest": ""
-    }
-  }
+  "pending": {}
 }
