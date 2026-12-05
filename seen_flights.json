@@ -38,6 +38,16 @@
       "callsign": "VDA8292",
       "first_added": "2026-12-05T06:20:38.776739+00:00",
       "fa_unconfirmed_dest": ""
+    },
+    "152adf": {
+      "callsign": "VDA8264",
+      "first_added": "2026-12-05T06:40:40.361662+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "152c97": {
+      "callsign": "VDA8192",
+      "first_added": "2026-12-05T06:40:41.824755+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
