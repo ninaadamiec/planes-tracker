@@ -40,6 +40,16 @@
       "callsign": "CVK7043",
       "first_added": "2026-12-05T09:40:40.072905+00:00",
       "fa_unconfirmed_dest": ""
+    },
+    "a45199": {
+      "callsign": "CMB170",
+      "first_added": "2026-12-05T12:01:10.469018+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "152c97": {
+      "callsign": "VDA8194",
+      "first_added": "2026-12-05T12:01:12.014616+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
