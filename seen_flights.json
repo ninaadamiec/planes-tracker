@@ -30,15 +30,15 @@
     "CMB384_EPRZ_2026-12-08": "2026-12-08T11:01:15.139719+00:00"
   },
   "pending": {
-    "ab2ae1": {
-      "callsign": "CMB508",
-      "first_added": "2026-12-08T15:40:36.412625+00:00",
-      "fa_unconfirmed_dest": ""
-    },
     "a9675d": {
       "callsign": "CMB384",
-      "first_added": "2026-12-08T17:01:15.120587+00:00",
+      "first_added": "2026-12-08T17:20:42.628354+00:00",
       "fa_unconfirmed_dest": "EPRZ"
+    },
+    "152c97": {
+      "callsign": "VDA108",
+      "first_added": "2026-12-08T17:20:46.228856+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
