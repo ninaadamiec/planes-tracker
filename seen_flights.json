@@ -30,14 +30,9 @@
     "CMB508_EPPO_2026-12-08": "2026-12-08T02:01:08.360651+00:00"
   },
   "pending": {
-    "152c96": {
-      "callsign": "VDA8090",
-      "first_added": "2026-12-08T04:40:42.253423+00:00",
-      "fa_unconfirmed_dest": ""
-    },
     "aa0559": {
       "callsign": "CMB380",
-      "first_added": "2026-12-08T04:51:34.524333+00:00",
+      "first_added": "2026-12-08T05:01:08.835896+00:00",
       "fa_unconfirmed_dest": "EPRZ"
     }
   }
