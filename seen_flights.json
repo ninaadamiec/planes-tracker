@@ -31,24 +31,9 @@
     "ADB3159__2026-12-08": "2026-12-08T09:20:46.465043+00:00"
   },
   "pending": {
-    "ab2ae1": {
-      "callsign": "CMB508",
-      "first_added": "2026-12-08T09:40:44.493936+00:00",
-      "fa_unconfirmed_dest": "EPPO"
-    },
-    "a4eb80": {
-      "callsign": "CMB135",
-      "first_added": "2026-12-08T10:01:19.330110+00:00",
-      "fa_unconfirmed_dest": ""
-    },
-    "a5e9af": {
-      "callsign": "CMB592",
-      "first_added": "2026-12-08T10:01:20.572313+00:00",
-      "fa_unconfirmed_dest": ""
-    },
-    "ab9639": {
-      "callsign": "CMB536",
-      "first_added": "2026-12-08T10:01:23.180734+00:00",
+    "152c96": {
+      "callsign": "VDA8090",
+      "first_added": "2026-12-08T10:20:50.242834+00:00",
       "fa_unconfirmed_dest": ""
     }
   }
