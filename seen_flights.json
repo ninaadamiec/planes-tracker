@@ -40,6 +40,21 @@
       "callsign": "VDA8315",
       "first_added": "2026-12-09T13:40:51.713166+00:00",
       "fa_unconfirmed_dest": ""
+    },
+    "a4c2ff": {
+      "callsign": "CMB406",
+      "first_added": "2026-12-09T14:20:55.810732+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "5082a8": {
+      "callsign": "CVK7020",
+      "first_added": "2026-12-09T14:20:57.048422+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "ab2ae1": {
+      "callsign": "CMB508",
+      "first_added": "2026-12-09T14:20:58.288689+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
