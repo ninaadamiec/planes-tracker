@@ -32,11 +32,6 @@
       "first_added": "2026-12-09T11:40:43.446838+00:00",
       "fa_unconfirmed_dest": ""
     },
-    "a4c2ff": {
-      "callsign": "CMB406",
-      "first_added": "2026-12-09T15:01:21.983870+00:00",
-      "fa_unconfirmed_dest": ""
-    },
     "508116": {
       "callsign": "CVK7045",
       "first_added": "2026-12-09T15:01:25.937200+00:00",
@@ -45,6 +40,11 @@
     "ab2ae1": {
       "callsign": "CMB508",
       "first_added": "2026-12-09T15:01:27.191831+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "ab4ea9": {
+      "callsign": "CMB518",
+      "first_added": "2026-12-09T15:04:17.682714+00:00",
       "fa_unconfirmed_dest": ""
     }
   }
