@@ -26,15 +26,15 @@
       "first_added": "2026-12-10T12:01:12.856467+00:00",
       "fa_unconfirmed_dest": ""
     },
-    "a523c6": {
-      "callsign": "CMB385",
-      "first_added": "2026-12-10T12:40:49.709824+00:00",
-      "fa_unconfirmed_dest": "EPRZ"
-    },
     "aa9d48": {
       "callsign": "CMB187",
       "first_added": "2026-12-10T13:01:18.859232+00:00",
       "fa_unconfirmed_dest": ""
+    },
+    "a523c6": {
+      "callsign": "CMB385",
+      "first_added": "2026-12-10T13:20:43.615200+00:00",
+      "fa_unconfirmed_dest": "EPRZ"
     }
   }
 }
