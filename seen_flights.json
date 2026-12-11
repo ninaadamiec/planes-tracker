@@ -18,19 +18,9 @@
     "CMB385_EPRZ_2026-12-10": "2026-12-10T12:40:48.407529+00:00"
   },
   "pending": {
-    "152adf": {
-      "callsign": "VDA8320",
-      "first_added": "2026-12-11T11:01:13.709047+00:00",
-      "fa_unconfirmed_dest": ""
-    },
     "50808f": {
       "callsign": "CVK7103",
       "first_added": "2026-12-11T12:20:38.384751+00:00",
-      "fa_unconfirmed_dest": ""
-    },
-    "5082a0": {
-      "callsign": "CVK7109",
-      "first_added": "2026-12-11T12:40:43.126407+00:00",
       "fa_unconfirmed_dest": ""
     },
     "152c98": {
