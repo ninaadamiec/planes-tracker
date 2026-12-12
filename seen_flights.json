@@ -18,14 +18,14 @@
     "ADB733F__2026-12-12": "2026-12-12T11:40:38.931285+00:00"
   },
   "pending": {
-    "a1f3aa": {
-      "callsign": "CMB502",
-      "first_added": "2026-12-12T22:01:03.708235+00:00",
-      "fa_unconfirmed_dest": ""
-    },
     "152c96": {
       "callsign": "VDA8092",
       "first_added": "2026-12-12T22:20:39.978086+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "152c97": {
+      "callsign": "VDA607",
+      "first_added": "2026-12-12T22:40:47.972938+00:00",
       "fa_unconfirmed_dest": ""
     }
   }
