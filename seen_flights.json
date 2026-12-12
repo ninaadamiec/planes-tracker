@@ -19,15 +19,15 @@
     "CMB386_EPRZ_2026-12-12": "2026-12-12T00:20:38.911982+00:00"
   },
   "pending": {
-    "a97639": {
-      "callsign": "CMB386",
-      "first_added": "2026-12-12T06:01:09.028953+00:00",
-      "fa_unconfirmed_dest": "EPRZ"
-    },
     "152c96": {
       "callsign": "VDA8092",
       "first_added": "2026-12-12T06:01:10.920940+00:00",
       "fa_unconfirmed_dest": ""
+    },
+    "a97639": {
+      "callsign": "CMB386",
+      "first_added": "2026-12-12T06:20:38.173181+00:00",
+      "fa_unconfirmed_dest": "EPRZ"
     }
   }
 }
