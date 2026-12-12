@@ -23,6 +23,11 @@
       "callsign": "VDA8092",
       "first_added": "2026-12-12T05:01:09.815947+00:00",
       "fa_unconfirmed_dest": ""
+    },
+    "a97639": {
+      "callsign": "CMB386",
+      "first_added": "2026-12-12T05:20:38.487212+00:00",
+      "fa_unconfirmed_dest": "EPRZ"
     }
   }
 }
