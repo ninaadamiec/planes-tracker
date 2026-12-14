@@ -17,9 +17,14 @@
     "CMB526_EPPO_2026-12-14": "2026-12-14T16:40:42.070829+00:00"
   },
   "pending": {
+    "a1f3aa": {
+      "callsign": "CMB502",
+      "first_added": "2026-12-14T17:01:14.098103+00:00",
+      "fa_unconfirmed_dest": ""
+    },
     "a5ed66": {
       "callsign": "CMB526",
-      "first_added": "2026-12-14T16:40:45.149365+00:00",
+      "first_added": "2026-12-14T17:01:16.912621+00:00",
       "fa_unconfirmed_dest": "EPPO"
     }
   }
