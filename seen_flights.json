@@ -20,6 +20,11 @@
       "callsign": "VDA8200",
       "first_added": "2026-12-14T16:01:12.524468+00:00",
       "fa_unconfirmed_dest": ""
+    },
+    "a5ed66": {
+      "callsign": "CMB526",
+      "first_added": "2026-12-14T16:20:38.617965+00:00",
+      "fa_unconfirmed_dest": "EPPO"
     }
   }
 }
