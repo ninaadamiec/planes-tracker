@@ -28,6 +28,11 @@
       "callsign": "CMB526",
       "first_added": "2026-12-14T23:20:45.236638+00:00",
       "fa_unconfirmed_dest": "EPPO"
+    },
+    "a8c3bd": {
+      "callsign": "CMB528",
+      "first_added": "2026-12-14T23:40:48.673025+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
