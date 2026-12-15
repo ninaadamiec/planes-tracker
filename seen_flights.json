@@ -19,14 +19,14 @@
     "ADB5631__2026-12-15": "2026-12-15T08:20:48.006045+00:00"
   },
   "pending": {
-    "a4eb80": {
-      "callsign": "CMB136",
-      "first_added": "2026-12-15T12:40:37.725979+00:00",
+    "a4c2ff": {
+      "callsign": "CMB406",
+      "first_added": "2026-12-15T13:00:49.707811+00:00",
       "fa_unconfirmed_dest": ""
     },
-    "a8c3bd": {
-      "callsign": "CMB528",
-      "first_added": "2026-12-15T12:40:38.976653+00:00",
+    "152c98": {
+      "callsign": "VDA8200",
+      "first_added": "2026-12-15T13:00:52.353876+00:00",
       "fa_unconfirmed_dest": ""
     }
   }
