@@ -20,10 +20,10 @@
     "ADB7133__2026-12-15": "2026-12-15T02:01:15.721408+00:00"
   },
   "pending": {
-    "152c98": {
-      "callsign": "VDA8200",
-      "first_added": "2026-12-15T02:01:16.867777+00:00",
-      "fa_unconfirmed_dest": ""
+    "a95881": {
+      "callsign": "CMB396",
+      "first_added": "2026-12-15T04:01:03.507102+00:00",
+      "fa_unconfirmed_dest": "EPRZ"
     }
   }
 }
