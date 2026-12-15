@@ -20,20 +20,15 @@
     "ADB7133__2026-12-15": "2026-12-15T02:01:15.721408+00:00"
   },
   "pending": {
-    "a95881": {
-      "callsign": "CMB396",
-      "first_added": "2026-12-15T05:01:15.679263+00:00",
-      "fa_unconfirmed_dest": ""
-    },
     "aa9830": {
       "callsign": "CMB551",
       "first_added": "2026-12-15T05:40:44.864023+00:00",
       "fa_unconfirmed_dest": ""
     },
-    "a8c3bd": {
-      "callsign": "CMB528",
-      "first_added": "2026-12-15T05:40:46.131371+00:00",
-      "fa_unconfirmed_dest": ""
+    "a95881": {
+      "callsign": "CMB396",
+      "first_added": "2026-12-15T06:01:10.927236+00:00",
+      "fa_unconfirmed_dest": "EPRZ"
     }
   }
 }
