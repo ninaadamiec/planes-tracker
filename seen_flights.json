@@ -34,8 +34,13 @@
   "pending": {
     "aa9830": {
       "callsign": "CMB555",
-      "first_added": "2026-12-18T14:20:32.391744+00:00",
+      "first_added": "2026-12-18T15:00:53.630936+00:00",
       "fa_unconfirmed_dest": "EPKK"
+    },
+    "1540a1": {
+      "callsign": "VDA8326",
+      "first_added": "2026-12-18T15:00:57.282800+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
