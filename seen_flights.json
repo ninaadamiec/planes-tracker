@@ -29,9 +29,14 @@
     "ADB360F__2026-12-18": "2026-12-18T05:00:51.444144+00:00"
   },
   "pending": {
-    "a51e24": {
-      "callsign": "CMB135",
-      "first_added": "2026-12-18T07:01:13.793359+00:00",
+    "aa9830": {
+      "callsign": "CMB555",
+      "first_added": "2026-12-18T07:20:37.618843+00:00",
+      "fa_unconfirmed_dest": "EPKK"
+    },
+    "5082a0": {
+      "callsign": "CVK7046",
+      "first_added": "2026-12-18T07:20:39.010970+00:00",
       "fa_unconfirmed_dest": ""
     }
   }
