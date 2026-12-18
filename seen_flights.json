@@ -30,14 +30,9 @@
     "CMB555_EPKK_2026-12-18": "2026-12-18T07:40:32.555161+00:00"
   },
   "pending": {
-    "152c97": {
-      "callsign": "VDA8325",
-      "first_added": "2026-12-18T09:40:40.723277+00:00",
-      "fa_unconfirmed_dest": ""
-    },
     "aa9830": {
       "callsign": "CMB555",
-      "first_added": "2026-12-18T11:00:54.586641+00:00",
+      "first_added": "2026-12-18T11:20:27.627237+00:00",
       "fa_unconfirmed_dest": "EPKK"
     }
   }
