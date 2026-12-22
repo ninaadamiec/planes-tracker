@@ -28,14 +28,9 @@
     "ADB7134__2026-12-22": "2026-12-22T02:20:50.129154+00:00"
   },
   "pending": {
-    "a1f3aa": {
-      "callsign": "CMB566",
-      "first_added": "2026-12-22T07:22:47.899617+00:00",
-      "fa_unconfirmed_dest": ""
-    },
-    "15409a": {
-      "callsign": "VDA8328",
-      "first_added": "2026-12-22T07:22:49.133468+00:00",
+    "15409f": {
+      "callsign": "VDA8342",
+      "first_added": "2026-12-22T08:00:51.351116+00:00",
       "fa_unconfirmed_dest": ""
     }
   }
