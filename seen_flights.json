@@ -51,6 +51,16 @@
       "callsign": "CMB575",
       "first_added": "2026-12-22T12:00:58.121552+00:00",
       "fa_unconfirmed_dest": ""
+    },
+    "a4c2ff": {
+      "callsign": "CMB4O6",
+      "first_added": "2026-12-22T12:40:38.419377+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "152c98": {
+      "callsign": "VDA8208",
+      "first_added": "2026-12-22T12:40:42.754863+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
