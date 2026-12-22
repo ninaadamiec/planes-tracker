@@ -36,6 +36,11 @@
       "callsign": "CMB598",
       "first_added": "2026-12-22T11:00:55.442720+00:00",
       "fa_unconfirmed_dest": ""
+    },
+    "152c97": {
+      "callsign": "VDA8255",
+      "first_added": "2026-12-22T11:40:36.852495+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
