@@ -41,6 +41,16 @@
       "callsign": "VDA8255",
       "first_added": "2026-12-22T11:40:36.852495+00:00",
       "fa_unconfirmed_dest": ""
+    },
+    "50808f": {
+      "callsign": "CVK7055",
+      "first_added": "2026-12-22T12:00:56.543088+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "aa9d48": {
+      "callsign": "CMB575",
+      "first_added": "2026-12-22T12:00:58.121552+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
