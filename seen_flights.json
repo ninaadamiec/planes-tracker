@@ -26,14 +26,14 @@
     "ADB361F__2026-12-22": "2026-12-22T16:40:36.417443+00:00"
   },
   "pending": {
-    "508116": {
-      "callsign": "CVK7016",
-      "first_added": "2026-12-23T13:20:38.157615+00:00",
-      "fa_unconfirmed_dest": ""
-    },
     "152c96": {
       "callsign": "VDA8294",
       "first_added": "2026-12-23T13:40:32.255634+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "a4c2ff": {
+      "callsign": "CMB406",
+      "first_added": "2026-12-23T14:00:56.602339+00:00",
       "fa_unconfirmed_dest": ""
     }
   }
