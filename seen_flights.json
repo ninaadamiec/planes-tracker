@@ -25,6 +25,16 @@
       "callsign": "VDA8343",
       "first_added": "2026-12-24T09:20:32.722693+00:00",
       "fa_unconfirmed_dest": ""
+    },
+    "152c96": {
+      "callsign": "VDA8295",
+      "first_added": "2026-12-24T10:01:05.068576+00:00",
+      "fa_unconfirmed_dest": ""
+    },
+    "a5ed66": {
+      "callsign": "CMB556",
+      "first_added": "2026-12-24T10:01:06.325242+00:00",
+      "fa_unconfirmed_dest": ""
     }
   }
 }
