@@ -18,15 +18,10 @@
     "ADB372F__2026-12-29": "2026-12-29T17:46:14.608791+00:00"
   },
   "pending": {
-    "15409a": {
-      "callsign": "VDA8348",
-      "first_added": "2026-12-29T23:14:03.839968+00:00",
-      "fa_unconfirmed_dest": ""
-    },
-    "15409f": {
-      "callsign": "VDA8330",
-      "first_added": "2026-12-29T23:14:05.687514+00:00",
-      "fa_unconfirmed_dest": ""
+    "a865e3": {
+      "callsign": "CMB578",
+      "first_added": "2026-12-30T03:34:16.671868+00:00",
+      "fa_unconfirmed_dest": "EPPW"
     }
   }
 }
